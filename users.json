@@ -1,0 +1,25 @@
+{
+    "user1": {
+        "name": "iqra",
+        "age": 26,
+        "city": "khewra",
+        "student": true,
+        "hobbies": [
+            "editing",
+            "cricket",
+            "traveling",
+            "reading"
+        ]
+    },
+    "user2": {
+        "name": "iquu",
+        "age": 23,
+        "city": "khewra",
+        "student": true,
+        "hobbies": [
+            "cricket",
+            "codding",
+            "reading"
+        ]
+    }
+}

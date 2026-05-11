@@ -1,0 +1,20 @@
+// [
+//     {
+//         "name": "iqra",
+//         "age": 260,
+//         "city": "khewra",
+//         "student": true,
+//         "hobbies": [
+//             "editing",
+//             "cricket",
+//             "traveling"
+//         ]
+//     },
+//      {
+//         "name": "iquu",
+//         "age": 23,
+//         "city": "khewra",
+//         "student": true,
+//         "hobbies": 260
+//     }
+// ]
